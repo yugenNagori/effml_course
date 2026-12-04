@@ -1,0 +1,13 @@
+...................                                                      [100%]
+19 passed in 52.44s
+
+part 1.1  0.5 / 0.5 sharding: DTensor shards, N=4, 8  (2/2 tests)
+part 1.2  1.5 / 1.5 forward: all-gather, free after forward, N=4, 8  (2/2 tests)
+part 1.3  1 / 1     backward: all-gather, reduce-scatter, gradient accumulation, N=4, 8  (2/2 tests)
+part 1.3  1.5 / 1.5 training == 1 process and FSDP2, N=4, 8  (2/2 tests)
+part 1.4  0.5 / 0.5 mixed precision bf16 == FSDP2  (3/3 tests)
+part 2.1  1 / 1     forward prefetch, N=4, 8  (2/2 tests)
+part 2.2  1 / 1     backward prefetch, N=4, 8  (2/2 tests)
+part 2.3  1 / 1     async reduce-scatter; training with overlap == 1 process and FSDP2  (4/4 tests)
+part 3    report: comparison with FSDP2 (2 points), graded by hand
+total: 8 / 8 (automatic part)

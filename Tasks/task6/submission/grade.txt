@@ -1,0 +1,14 @@
+.........................                                                [100%]
+25 passed in 48.90s
+
+part 1  +0.5  cp_shard  (1/1 tests)
+part 1  +1.0  allgather_attention: forward + backward, N=4, 8  (2/2 tests)
+part 1  +1.5  training with allgather == 1 process  (4/4 tests)
+part 2  +1.0  ring_attention: forward + backward, N=4, 8, P2P only  (2/2 tests)
+part 2  +1.0  training with ring == 1 process  (4/4 tests)
+part 3  +1.0  all-to-all: equal splits  (2/2 tests)
+part 3  +1.0  all-to-all: uneven and empty splits, subgroups  (2/2 tests)
+part 3  +1.0  all-to-all: autograd  (2/2 tests)
+part 4  +1.0  ulysses_attention: forward + backward, N=4, 8  (2/2 tests)
+part 4  +1.0  training with ulysses == 1 process  (4/4 tests)
+total: 10 / 10
